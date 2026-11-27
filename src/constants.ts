@@ -163,7 +163,7 @@ export const SOCIALS = [
   { name: 'YouTube', url: 'https://www.youtube.com/@gedion_dev' },
   { name: 'Facebook', url: 'https://www.facebook.com/gediondev' },
   { name: 'Instagram', url: 'https://www.instagram.com/gedion.dev' },
-  { name: 'TikTok', url: 'https://www.tiktok.com/@gedion_dev' },
+  { name: 'TikTok', url: 'https://www.tiktok.com/@gediondev' },
   { name: 'Telegram', url: 'https://t.me/gedion_dev' },
   { name: 'WhatsApp', url: 'https://whatsapp.com/channel/0029VbDXVEo9hXF2NblfIs0Y' },
 
